@@ -1,0 +1,77 @@
+# ---------------------------
+# Python / Project ignores
+# ---------------------------
+
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# ---------------------------
+# Logs & Raw Data
+# ---------------------------
+
+data/
+*.log
+*.txt
+*.csv
+*.parquet
+
+# Keep the folder but ignore contents
+!data/.gitkeep
+
+# ---------------------------
+# Databases
+# ---------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------------------------
+# OS / Editor Files
+# ---------------------------
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---------------------------
+# Streamlit Cache
+# ---------------------------
+
+.streamlit/
+**/.streamlit/
+**/cache/
+**/cachedir/
+
+# ---------------------------
+# Build artifacts
+# ---------------------------
+
+dist/
+build/
+*.egg-info/
+
+# ---------------------------
+# AWS and Credentials (Danger)
+# ---------------------------
+
+*.pem
+*.key
+*.pub
+.aws/
+aws_credentials.txt
+secrets.json
+.env
+.env.*
