@@ -8,6 +8,3 @@ This project provides:
 ✔ Real-time ingestion via AWS (Kinesis → Lambda → FastAPI)  
 ✔ SQLite or PostgreSQL storage  
 
-## 🚀 How to Run Locally
-
-### Start API
